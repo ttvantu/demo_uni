@@ -1,0 +1,14 @@
+{
+    "api": {
+        "baseUrl": "https://api.example.com",
+        "timeout": 1000220,
+        "version": "v1"
+    },
+    "app": {
+        "name": "uni-preset-vue",
+        "version": "1.0.1"
+    },
+    "theme": {
+        "name": "light"
+    }
+}

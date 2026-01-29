@@ -1,0 +1,80 @@
+/* 自定义预检样式（替代 tailwind 的 preflight） */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 注意：主题色定义在 theme.scss 中，由 index.scss 统一导入 */
+
+/* uni-app 基础样式重置 */
+page {
+    /* 基础样式 */
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-size: 32rpx;
+    /* line-height: 1.5; */
+    color: var(--color-text-primary);
+    background-color: var(--color-bg-primary) !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* 只在 App 端设置 page 背景色，不影响内部元素 */
+/* #ifdef APP-PLUS */
+.dark page {
+    background-color: #000000 !important;
+}
+
+/* 不强制设置 view 的背景色，让组件自己控制 */
+/* #endif */
+
+/* 移除默认边距 */
+view,
+text,
+image,
+button,
+input,
+textarea,
+scroll-view,
+swiper-item {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 图片默认样式 */
+image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* 按钮重置 */
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    line-height: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+}
+
+/* 链接样式 */
+navigator {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 自定义基础类 */
+.container {
+    width: 100%;
+    height: 100%;
+}
+
+/* @media (min-width: 768px) {
+    .container {
+        max-width: 750px;
+    }
+} */
+
+/* 暗黑模式支持已在 theme.scss 中定义 */

@@ -1,0 +1,233 @@
+/**
+ * 主题色定义文件
+ * 统一管理所有主题的CSS变量
+ */
+
+/* ==================== 浅色主题（默认） ==================== */
+:root,
+page {
+    /* 基础品牌色 */
+    --color-primary: #007aff;
+    --color-secondary: #5856d6;
+    --color-success: #34c759;
+    --color-warning: #ff9500;
+    --color-error: #ff3b30;
+    --color-info: #5ac8fa;
+
+    /* 文本颜色 */
+    --color-text-primary: #000000;
+    --color-text-secondary: #666666;
+    --color-text-tertiary: #999999;
+    --color-text-quaternary: #c7c7cc;
+    --color-text-inverse: #ffffff;
+
+    /* 背景颜色 */
+    --color-bg-primary: #ffffff;
+    --color-bg-secondary: #f2f2f7;
+    --color-bg-tertiary: #e5e5ea;
+    --color-bg-quaternary: #ffffff;
+    --color-card: #f2f2f7;
+    --color-modal: #ffffff;
+
+    /* 边框颜色 */
+    --color-border-primary: #c6c6c8;
+    --color-border-secondary: #e5e5ea;
+    --color-border-tertiary: #f2f2f7;
+
+    /* 分割线颜色 */
+    --color-separator: #c6c6c8;
+
+    /* 阴影颜色 */
+    --color-shadow-light: rgba(0, 0, 0, 0.1);
+    --color-shadow-medium: rgba(0, 0, 0, 0.15);
+    --color-shadow-heavy: rgba(0, 0, 0, 0.2);
+
+    /* 渐变色 */
+    --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    --gradient-success: linear-gradient(135deg, var(--color-success), #30d158);
+    --gradient-warning: linear-gradient(135deg, var(--color-warning), #ff9f0a);
+    --gradient-error: linear-gradient(135deg, var(--color-error), #ff453a);
+
+    /* 安全区域 */
+    --safe-area-inset-top: env(safe-area-inset-top);
+    --safe-area-inset-bottom: env(safe-area-inset-bottom);
+    --safe-area-inset-left: env(safe-area-inset-left);
+    --safe-area-inset-right: env(safe-area-inset-right);
+}
+
+/* ==================== 暗黑主题 ==================== */
+.dark,
+.dark page,
+page.dark {
+    /* 基础品牌色（暗黑模式下稍微调亮） */
+    --color-primary: #0a84ff;
+    --color-secondary: #5e5ce6;
+    --color-success: #30d158;
+    --color-warning: #ff9f0a;
+    --color-error: #ff453a;
+    --color-info: #64d2ff;
+
+    /* 文本颜色 */
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #8e8e93;
+    --color-text-tertiary: #48484a;
+    --color-text-quaternary: #3a3a3c;
+    --color-text-inverse: #000000;
+
+    /* 背景颜色 */
+    --color-bg-primary: #000000;
+    --color-bg-secondary: #1c1c1e;
+    --color-bg-tertiary: #2c2c2e;
+    --color-bg-quaternary: #1c1c1e;
+    --color-card: #1c1c1e;
+    --color-modal: #2c2c2e;
+
+    /* 边框颜色 */
+    --color-border-primary: #38383a;
+    --color-border-secondary: #48484a;
+    --color-border-tertiary: #3a3a3c;
+
+    /* 分割线颜色 */
+    --color-separator: #38383a;
+
+    /* 阴影颜色 */
+    --color-shadow-light: rgba(0, 0, 0, 0.3);
+    --color-shadow-medium: rgba(0, 0, 0, 0.4);
+    --color-shadow-heavy: rgba(0, 0, 0, 0.5);
+
+    /* 渐变色（暗黑模式） */
+    --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    --gradient-success: linear-gradient(135deg, var(--color-success), #34c759);
+    --gradient-warning: linear-gradient(135deg, var(--color-warning), #ff9500);
+    --gradient-error: linear-gradient(135deg, var(--color-error), #ff3b30);
+}
+
+/* ==================== 蓝色主题 ==================== */
+[data-theme="blue"],
+[data-theme="blue"] page {
+    /* 基础品牌色 */
+    --color-primary: #0066cc;
+    --color-secondary: #004499;
+    --color-success: #28a745;
+    --color-warning: #ffc107;
+    --color-error: #dc3545;
+    --color-info: #17a2b8;
+
+    /* 文本颜色 */
+    --color-text-primary: #1a1a1a;
+    --color-text-secondary: #4a4a4a;
+    --color-text-tertiary: #7a7a7a;
+    --color-text-quaternary: #aaaaaa;
+    --color-text-inverse: #ffffff;
+
+    /* 背景颜色 */
+    --color-bg-primary: #f0f8ff;
+    --color-bg-secondary: #e6f3ff;
+    --color-bg-tertiary: #cce7ff;
+    --color-bg-quaternary: #ffffff;
+    --color-card: #e6f3ff;
+    --color-modal: #ffffff;
+
+    /* 边框颜色 */
+    --color-border-primary: #b3d9ff;
+    --color-border-secondary: #cce7ff;
+    --color-border-tertiary: #e6f3ff;
+
+    /* 分割线颜色 */
+    --color-separator: #b3d9ff;
+
+    /* 阴影颜色 */
+    --color-shadow-light: rgba(0, 102, 204, 0.1);
+    --color-shadow-medium: rgba(0, 102, 204, 0.15);
+    --color-shadow-heavy: rgba(0, 102, 204, 0.2);
+
+    /* 渐变色 */
+    --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    --gradient-success: linear-gradient(135deg, var(--color-success), #218838);
+    --gradient-warning: linear-gradient(135deg, var(--color-warning), #e0a800);
+    --gradient-error: linear-gradient(135deg, var(--color-error), #c82333);
+}
+
+/* ==================== 绿色主题 ==================== */
+[data-theme="green"],
+[data-theme="green"] page {
+    /* 基础品牌色 */
+    --color-primary: #28a745;
+    --color-secondary: #218838;
+    --color-success: #28a745;
+    --color-warning: #ffc107;
+    --color-error: #dc3545;
+    --color-info: #17a2b8;
+
+    /* 文本颜色 */
+    --color-text-primary: #1a1a1a;
+    --color-text-secondary: #4a4a4a;
+    --color-text-tertiary: #7a7a7a;
+    --color-text-quaternary: #aaaaaa;
+    --color-text-inverse: #ffffff;
+
+    /* 背景颜色 */
+    --color-bg-primary: #f0fff4;
+    --color-bg-secondary: #e6ffed;
+    --color-bg-tertiary: #ccffe6;
+    --color-bg-quaternary: #ffffff;
+    --color-card: #e6ffed;
+    --color-modal: #ffffff;
+
+    /* 边框颜色 */
+    --color-border-primary: #b3e6cc;
+    --color-border-secondary: #ccffe6;
+    --color-border-tertiary: #e6ffed;
+
+    /* 分割线颜色 */
+    --color-separator: #b3e6cc;
+
+    /* 阴影颜色 */
+    --color-shadow-light: rgba(40, 167, 69, 0.1);
+    --color-shadow-medium: rgba(40, 167, 69, 0.15);
+    --color-shadow-heavy: rgba(40, 167, 69, 0.2);
+
+    /* 渐变色 */
+    --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    --gradient-success: linear-gradient(135deg, var(--color-success), #218838);
+    --gradient-warning: linear-gradient(135deg, var(--color-warning), #e0a800);
+    --gradient-error: linear-gradient(135deg, var(--color-error), #c82333);
+}
+
+/* App端特殊处理 - 使用更强的选择器优先级 */
+/* #ifdef APP-PLUS */
+uni-page.dark,
+uni-page-wrapper.dark,
+uni-page-body.dark,
+.dark page,
+.dark uni-page,
+.dark uni-page-wrapper,
+.dark uni-page-body {
+    background-color: #000000 !important;
+}
+
+uni-page[data-theme="blue"],
+uni-page-wrapper[data-theme="blue"],
+uni-page-body[data-theme="blue"],
+[data-theme="blue"] page,
+[data-theme="blue"] uni-page,
+[data-theme="blue"] uni-page-wrapper,
+[data-theme="blue"] uni-page-body {
+    background-color: #f0f8ff !important;
+}
+
+uni-page[data-theme="green"],
+uni-page-wrapper[data-theme="green"],
+uni-page-body[data-theme="green"],
+[data-theme="green"] page,
+[data-theme="green"] uni-page,
+[data-theme="green"] uni-page-wrapper,
+[data-theme="green"] uni-page-body {
+    background-color: #f0fff4 !important;
+}
+/* #endif */
+
+/* 全局过渡效果 */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
